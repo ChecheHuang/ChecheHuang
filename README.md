@@ -1,4 +1,4 @@
-<h2 align="center">黃聖崴 Carl</h2>
+<h2 align="center">Carl Huang</h2>
 <p align="center">全端工程師｜五年經驗｜前端 → 後端 → 裝置層｜AI 輔助開發（Claude Code）</p>
 
 <p align="center">
@@ -33,23 +33,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ChecheHuang/docker-tutorials">docker-tutorials</a></h4>
-      25 章 Docker 教學，用同一個 Go 服務從第一個 Dockerfile 演進到 CI 自動發佈。<br /><br />
-      <code>Docker</code> <code>Compose</code> <code>Go</code> <code>CI/CD</code>
+      <h4><a href="https://github.com/ChecheHuang/aoi-defect-tracker">aoi-defect-tracker</a></h4>
+      光電產線 AOI 不良品追蹤：匯入機台 CSV、品保複判、良率報表，並提供 API 給 MES／ERP。<br /><br />
+      <code>C#</code> <code>ASP.NET Core</code> <code>Oracle</code> <code>Vue 3</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ChecheHuang/go-tutorials">go-tutorials</a></h4>
-      52 堂 Go 後端課程，搭配部落格 API 與搶票系統兩個實戰專案。<br /><br />
-      <code>Go</code> <code>Backend</code>
+      <h4><a href="https://github.com/ChecheHuang/pixel-agents-app">pixel-agents-app</a></h4>
+      把 Claude Code 的工作狀態變成像素辦公室的桌面 App，另外加上 Git、檔案檢視與內建終端機。<br /><br />
+      <code>Tauri 2</code> <code>Rust</code> <code>JavaScript</code> <code>Claude Code</code>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ChecheHuang/rust-tutorials">rust-tutorials</a></h4>
-      54 章 Rust 教學，從語言核心到 axum／actix-web 與 Tauri。<br /><br />
-      <code>Rust</code> <code>axum</code> <code>actix-web</code> <code>Tauri</code>
-    </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
